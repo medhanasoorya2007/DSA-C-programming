@@ -54,11 +54,9 @@ int main() {
     top = -1;
     push(10); push(20); push(30);
     
- 
     printf("\n=== 2. Balanced parentheses ===\n");
     printf("{[()]} -> %s\n", isBalanced("{[()]}") ? "Balanced" : "Not balanced");
     printf("{[(])} -> %s\n", isBalanced("{[(])}") ? "Balanced" : "Not balanced");
  
     return 0;
 }
- 
